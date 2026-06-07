@@ -1,0 +1,23 @@
+CITY_MAP = {
+    "Kerala": "Kochi",
+    "Goa": "Panaji",
+    "Rajasthan": "Jaipur",
+    "Tamil Nadu": "Chennai",
+    "Karnataka": "Bengaluru",
+    "Andhra Pradesh": "Visakhapatnam",
+    "Telangana": "Hyderabad",
+    "Maharashtra": "Mumbai",
+    "Gujarat": "Ahmedabad",
+    "West Bengal": "Kolkata",
+    "Punjab": "Chandigarh",
+    "Haryana": "Gurugram",
+    "Uttar Pradesh": "Lucknow",
+    "Madhya Pradesh": "Bhopal",
+    "Bihar": "Patna",
+    "Odisha": "Bhubaneswar",
+    "Assam": "Guwahati",
+    "Jammu and Kashmir": "Srinagar",
+    "Ladakh": "Leh",
+    "Himachal Pradesh": "Shimla",
+    "Uttarakhand": "Dehradun"
+}

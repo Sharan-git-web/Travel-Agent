@@ -1,0 +1,69 @@
+# FastAPI
+fastapi
+uvicorn[standard]
+python-multipart
+
+# LangChain & LangGraph
+langchain
+langgraph
+langchain-openai
+langchain-community
+
+# OpenAI
+openai
+groq
+
+# Database
+sqlalchemy
+psycopg2-binary
+asyncpg
+
+# Supabase
+supabase
+
+# Redis
+redis
+upstash-redis
+
+# Environment Variables
+python-dotenv
+
+# Validation
+pydantic
+pydantic-settings
+
+# HTTP Requests
+httpx
+requests
+
+# Weather API
+openweathermap-api
+
+# Tavily Search
+tavily-python
+
+# Maps
+googlemaps
+
+# Monitoring
+langsmith
+
+# PDF Generation
+reportlab
+
+# Utilities
+orjson
+tenacity
+
+# Logging
+loguru
+
+# Date Handling
+python-dateutil
+
+# Authentication
+python-jose
+passlib[bcrypt]
+
+# CORS
+starlette
